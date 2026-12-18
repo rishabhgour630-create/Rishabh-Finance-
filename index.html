@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="hi-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rishabh Gour Finance | Loans, Credit Cards & Bank Accounts</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #121c33;
+      --accent: #f59e0b;
+      --accent-2: #10b981;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --border: rgba(255,255,255,0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.5; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 20px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-size: 1.25rem; font-weight: 800; color: var(--accent); }
+    .nav-cta {
+      background: var(--accent-2); color: #052e16; text-decoration: none;
+      padding: 10px 16px; border-radius: 10px; font-weight: 700;
+    }
+    .hero { padding: 36px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; align-items: center; }
+    .hero h1 { font-size: 2rem; line-height: 1.2; margin-bottom: 12px; }
+    .hero p { color: var(--muted); margin-bottom: 18px; }
+    .badge { display: inline-block; background: rgba(245,158,11,0.15); color: var(--accent); padding: 6px 12px; border-radius: 999px; font-size: 0.85rem; margin-bottom: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 20px 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 18px;
+    }
+    .card h3 { margin-bottom: 6px; color: var(--accent); }
+    .card p { color: var(--muted); font-size: 0.92rem; }
+    label { display: block; font-size: 0.9rem; color: var(--muted); margin-top: 12px; margin-bottom: 6px; }
+    input, select {
+      width: 100%; padding: 11px 12px; border-radius: 10px;
+      border: 1px solid var(--border); background: #0b1220; color: var(--text);
+    }
+    .btn {
+      width: 100%; margin-top: 16px; padding: 13px; border: none; border-radius: 12px;
+      background: var(--accent); color: #111827; font-weight: 800; font-size: 1rem; cursor: pointer;
+    }
+    .emi-box { margin-top: 14px; padding: 14px; border-radius: 12px; background: rgba(16,185,129,0.12); border: 1px solid rgba(16,185,129,0.35); }
+    .cibil-banner {
+      margin: 24px 0; padding: 20px; border-radius: 16px;
+      background: linear-gradient(135deg, rgba(245,158,11,0.18), rgba(16,185,129,0.18));
+      border: 1px solid var(--border);
+    }
+    footer {
+      margin-top: 36px; padding: 20px 0; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 0.92rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Rishabh Gour Finance</div>
+      <a class="nav-cta" href="https://wa.me/919303022546?text=Namaste%20Rishabh%20ji%2C%20mujhe%20loan%20ya%20card%20ki%20jankari%20chahiye." target="_blank">WhatsApp Direct</a>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="badge">Trusted DSA Partner • Fast Eligibility Check</span>
+        <h1>Personal Loan, Business Loan & Credit Cards — Ek Jagah</h1>
+        <p>Low CIBIL ya zero score ho to FD Credit Card se shuruat karein. Salaried aur dukandaron ke liye transparent guidance aur direct WhatsApp support.</p>
+        <div class="grid">
+          <div class="card"><h3>Personal Loan</h3><p>Salaried profiles ke liye fast processing aur balance transfer option.</p></div>
+          <div class="card"><h3>Business Loan</h3><p>Shopkeepers, traders aur MSMEs ke liye working capital support.</p></div>
+          <div class="card"><h3>Credit Card</h3><p>Rewards, cashback aur lifestyle benefits ke saath options.</p></div>
+          <div class="card"><h3>FD Credit Card</h3><p>Bina income proof ke FD par card aur CIBIL score build karne ka rasta.</p></div>
+          <div class="card"><h3>Bank Account</h3><p>Savings aur Current account opening mein step-by-step madad.</p></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Quick Eligibility & WhatsApp Form</h3>
+        <form id="leadForm">
+          <label for="name">Aapka Naam</label>
+          <input id="name" type="text" required placeholder="Jaise: Rahul Sharma" />
+
+          <label for="phone">Mobile Number</label>
+          <input id="phone" type="tel" required placeholder="10-digit number" />
+
+          <label for="service">Service Chunein</label>
+          <select id="service">
+            <option>Personal Loan</option>
+            <option>Business Loan</option>
+            <option>Credit Card</option>
+            <option>FD Credit Card</option>
+            <option>Bank Account Open</option>
+          </select>
+
+          <label for="amount">Amount / FD Budget (₹)</label>
+          <input id="amount" type="number" placeholder="Jaise: 300000" />
+
+          <button class="btn" type="submit">WhatsApp Par Eligibility Bhejein</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="cibil-banner">
+      <h3>CIBIL Booster Cross-Sell Path</h3>
+      <p>Pehle Bank Account ya FD Credit Card se credit history banayein → 6 mahine baad better Credit Card ya Personal/Business Loan ke liye apply karein.</p>
+    </section>
+
+    <section class="card">
+      <h3>EMI Calculator</h3>
+      <div class="grid">
+        <div>
+          <label for="loanAmt">Loan Amount (₹)</label>
+          <input id="loanAmt" type="number" value="500000" />
+        </div>
+        <div>
+          <label for="rate">Interest Rate (% p.a.)</label>
+          <input id="rate" type="number" step="0.1" value="12.5" />
+        </div>
+        <div>
+          <label for="tenure">Tenure (Months)</label>
+          <input id="tenure" type="number" value="36" />
+        </div>
+      </div>
+      <div class="emi-box" id="emiResult">Estimated Monthly EMI: ₹16,727</div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>Rishabh Gour</strong><br />
+        Phone / WhatsApp: <a href="tel:+919303022546">+91 9303022546</a><br />
+        Email: <a href="mailto:rishabhgour630@gmail.com">rishabhgour630@gmail.com</a>
+      </div>
+      <div>Disclaimer: Final approval, interest rate aur eligibility partner bank/NBFC ke terms par depend karte hain.</div>
+    </footer>
+  </div>
+
+  <script>
+    const AGENT_WHATSAPP_NUMBER = "919303022546";
+
+    function calcEMI() {
+      const P = parseFloat(document.getElementById("loanAmt").value) || 0;
+      const annualR = parseFloat(document.getElementById("rate").value) || 0;
+      const n = parseInt(document.getElementById("tenure").value, 10) || 1;
+      const r = annualR / 12 / 100;
+      let emi = 0;
+      if (P > 0 && n > 0) {
+        emi = r === 0 ? P / n : (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+      }
+      document.getElementById("emiResult").textContent =
+        "Estimated Monthly EMI: ₹" + Math.round(emi).toLocaleString("en-IN");
+    }
+
+    ["loanAmt", "rate", "tenure"].forEach(id => {
+      document.getElementById(id).addEventListener("input", calcEMI);
+    });
+    calcEMI();
+
+    document.getElementById("leadForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const service = document.getElementById("service").value;
+      const amount = document.getElementById("amount").value.trim();
+      const text = `Namaste Rishabh ji, mujhe *${service}* ke liye inquiry karni hai.%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AAmount/Budget: ${encodeURIComponent(amount || "Not specified")}`;
+      window.open(`https://wa.me/${AGENT_WHATSAPP_NUMBER}?text=${text}`, "_blank");
+    });
+  </script>
+</body>
+      </html>
